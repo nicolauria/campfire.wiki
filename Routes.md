@@ -1,3 +1,4 @@
 ### Backend Routes
 `GET StaticPagesController#root`<br />
-`GET api/users`
+`GET api/user/:id` - info for individual user<br />
+`POST api/session` - user sign up<br />
