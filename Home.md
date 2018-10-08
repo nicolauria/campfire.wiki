@@ -6,4 +6,6 @@
 
 [State](https://github.com/nicolauria/patter/wiki/State)
 
+[Frontend Routes and Components](https://github.com/nicolauria/patter/wiki/Frontend-Routes-and-Components)
+
 [Routes](https://github.com/nicolauria/patter/wiki/Routes)
