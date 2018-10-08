@@ -5,3 +5,5 @@
 [Schema](https://github.com/nicolauria/patter/wiki/Schema)
 
 [State](https://github.com/nicolauria/patter/wiki/State)
+
+[Routes](https://github.com/nicolauria/patter/wiki/Routes)
