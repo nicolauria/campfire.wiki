@@ -22,6 +22,14 @@ column name     | data type | details
 `body  `      	  | text      | not null
 `user_id` 	  | integer   | not null
 
+## `conversation (direct message)`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `              | integer   | not null, primary key
+`body  `      	   | text      | not null
+`user_id` 	   | integer   | not null
+`receiving_user_id`| integer   | not null
+
 ## `permissions` (joins table)
 column name     | data type | details
 ----------------|-----------|-----------------------
