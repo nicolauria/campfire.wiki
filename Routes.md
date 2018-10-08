@@ -1,3 +1,3 @@
 ### Backend Routes
-`GET StaticPagesController#root`$nbsp;
+`GET StaticPagesController#root`<br />
 `GET api/users`
