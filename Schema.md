@@ -22,14 +22,14 @@ column name     | data type | details
 `body  `      	  | text      | not null
 `user_id` 	  | integer   | not null
 
-## `permissions`
+## `permissions` (joins table)
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `user_id  `       | integer   | not null, indexed
 `channel_id`      | integer   | not null, indexed
 
-## `subscriptions`
+## `subscriptions` (joins table)
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
