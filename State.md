@@ -1,3 +1,4 @@
+```js
 {
   entities: {
     channels: {
@@ -41,3 +42,5 @@
     slackForm: ["Form body cannot be blank"],
   },
   session: { currentUserId: 25 }
+}
+```
