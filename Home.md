@@ -8,4 +8,4 @@
 
 [Frontend Routes and Components](https://github.com/nicolauria/patter/wiki/Frontend-Routes-and-Components)
 
-[Routes](https://github.com/nicolauria/patter/wiki/Routes)
+[Backend Routes](https://github.com/nicolauria/patter/wiki/Backend-Routes)
