@@ -1,0 +1,37 @@
+## `users`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`username  `      | string    | not null, indexed, unique
+`email`   	  | string    | not null, unique
+`password_digest` | string    | not null
+`session_token`   | string    | not null, indexed, unique
+
+## `channels`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`name  `      	  | string    | not null, indexed, unique
+`private` 	  | boolean   | not null
+`description`     | string    | not null
+
+## `messages`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`body  `      	  | text      | not null
+`user_id` 	  | integer   | not null
+
+## `permissions`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`user_id  `       | integer   | not null, indexed
+`channel_id`      | integer   | not null, indexed
+
+## `subscriptions`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`user_id  `       | integer   | not null, indexed
+`channel_id` 	  | integer   | not null, indexed
