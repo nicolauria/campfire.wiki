@@ -17,14 +17,17 @@ column name     | data type | details
 `private` 	  | boolean   | not null
 `description`     | string    | not null
 
+`has_many` messages
+
 ## `messages`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `body  `      	  | text      | not null
 `user_id` 	  | integer   | not null
+`channel_id` 	  | integer   | not null
 
-`belongs_to` user
+`belongs_to` user, channel
 
 ## `conversation (direct message)`
 column name     | data type | details
