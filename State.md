@@ -6,7 +6,8 @@
         id: 1,
         name: "app-academy",
         private: true,
-        description: "this is the channel for App Academy!"
+        description: "this is the channel for App Academy!",
+        direct_message: true
       },
     },
     messages: {
@@ -27,10 +28,7 @@
       11: {
         id: 11,
         username: "william103",
-        email: "william@gmail.com",
-        password_digest: "sdfj2i3hi4i2ji3j2h",
-        session_token: "fewiosow2329s"
-
+        email: "william@gmail.com"
       }
     }
   },
