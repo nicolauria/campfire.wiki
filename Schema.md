@@ -7,9 +7,7 @@ column name     | data type | details
 `password_digest` | string    | not null
 `session_token`   | string    | not null, indexed, unique
 
-`has_many` messages
-`has_many` conversations
-`has_many` received_conversations
+`has_many` messages, conversations, received_conversations
 
 ## `channels`
 column name     | data type | details
@@ -36,8 +34,7 @@ column name     | data type | details
 `user_id` 	   | integer   | not null
 `receiving_user_id`| integer   | not null
 
-`belongs_to` user
-`belongs_to` receiving_user
+`belongs_to` user, receiving_user
 
 ## `permissions` (joins table)
 column name     | data type | details
