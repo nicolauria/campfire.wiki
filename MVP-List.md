@@ -1,6 +1,6 @@
 ##  1. Hosting on Heroku (10/09/2018)
 
-## 2. New account creation, login, and guest/demo login (10/10/2018, 2 days)
+## 2. New account, login, and guest/demo login (10/10/2018, 2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't access messaging without logging in
